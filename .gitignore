@@ -1,5 +1,5 @@
-tmp
-temp
+tmp/
+temp/
 tmp/worktrees
 temp/worktrees
 
@@ -7,3 +7,6 @@ temp/worktrees
 node_modules/
 dist/
 .astro/
+
+# machine-local symlink to ORESoftware/my-ai AGENTS.md; never committed
+.ores/
